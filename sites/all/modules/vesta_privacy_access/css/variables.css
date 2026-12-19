@@ -1,0 +1,18 @@
+:root{
+  --font-family: ''Calibri'', sans-serif;
+
+  --title-color: #303030;
+  --text-color: #303030;
+  --link-color: #303030;
+
+  --btn-color: #FFFFFF;
+  --btn-color-hover: #FFFFFF;
+  --btn-background: #f70600;
+  --btn-background-hover: #000000;
+  --btn-border-width: 1x;
+  --btn-border-color: #f70600;
+  --btn-border-color-hover: #000000;
+  --btn-border-radius: 30px;
+
+  --transition-animation: .2s;
+}
